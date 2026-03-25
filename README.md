@@ -97,7 +97,8 @@ After editing in Power BI Desktop, save the `.pbix`, then:
 
 ```bash
 # 1. Extract the .pbix to text files
-pbi-tools extract "MySalesReport.pbix"
+pbi-tools extract "ECI_Anamolies.pbix"
+Note - If you are getting an error then try to use the full path like '"/d/Pawan/Power BI/pbi-tools/pbi-tools.exe" extract "ECI_Anamolies.pbix"
 
 # 2. Check what changed
 git status
