@@ -1,5 +1,5 @@
 # Git Version Control for Power BI & Microsoft Fabric
-### A free, practical alternative to SharePoint versioning — no Premium licence required
+### A free, practical alternative to SharePoint versioning, no Premium licence required
 
 ---
 
